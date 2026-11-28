@@ -5,11 +5,11 @@
 	(uuid "9ae8a131-9f13-49bd-8fb7-91ebb13a6119")
 	(paper "A4" portrait)
 	(title_block
-		(title "Эффект дисторшн FD-1. Схема электрич. принципиальная")
+		(title "Плата FD-1 исп. ${VARIANT}. Схема электрич. принципиальная")
 		(date "2021-11-01")
 		(rev "0")
 		(company "Alimach")
-		(comment 1 "2026080016.001-${VARIANT} Э3")
+		(comment 1 "2026080016.001_FD-1-PCBA-${VARIANT} Э3")
 		(comment 2 "© Алимов А., 2026")
 		(comment 3 "License Creative Commons Attribution-NonCommercial 4.0 International")
 	)
@@ -5309,17 +5309,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 76.2 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 76.2 62.23 0)
 			(hide yes)
@@ -5472,17 +5461,6 @@
 			)
 		)
 		(property "Diy-tubes_link" ""
-			(at 116.84 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 116.84 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -5731,17 +5709,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 35.56 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 35.56 54.61 0)
 			(hide yes)
@@ -5899,17 +5866,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 68.58 62.23 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 68.58 62.23 90)
 			(hide yes)
@@ -6045,17 +6001,6 @@
 			)
 		)
 		(property "Diy-tubes_link" "https://diy-tubes.ru/index.php?route=product/product&path=25_32&product_id=912"
-			(at 60.96 62.23 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 60.96 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -6213,17 +6158,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 57.15 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 57.15 69.85 0)
 			(hide yes)
@@ -6361,17 +6295,6 @@
 			)
 		)
 		(property "Manufacturer" "KLS"
-			(at 52.07 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 52.07 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -6683,17 +6606,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 69.85 76.2 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 69.85 76.2 90)
 			(hide yes)
@@ -6829,17 +6741,6 @@
 			)
 		)
 		(property "Manufacturer" "KLS"
-			(at 88.9 76.2 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 88.9 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -6995,17 +6896,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 88.9 85.09 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 88.9 85.09 90)
 			(hide yes)
@@ -7143,17 +7033,6 @@
 			)
 		)
 		(property "Manufacturer" "KLS"
-			(at 62.23 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 62.23 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -7390,17 +7269,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 62.23 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 62.23 92.71 0)
 			(hide yes)
@@ -7539,17 +7407,6 @@
 			)
 		)
 		(property "Diy-tubes_link" ""
-			(at 109.22 62.23 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 109.22 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -7705,17 +7562,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 116.84 62.23 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 116.84 62.23 90)
 			(hide yes)
@@ -7854,17 +7700,6 @@
 			)
 		)
 		(property "Diy-tubes_link" "https://diy-tubes.ru/index.php?route=product/product&path=25_63&product_id=170"
-			(at 158.75 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 158.75 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8025,17 +7860,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 176.53 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 176.53 60.96 0)
 			(hide yes)
@@ -8184,17 +8008,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 123.19 71.12 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 123.19 71.12 90)
 			(hide yes)
@@ -8322,17 +8135,6 @@
 			)
 		)
 		(property "MPN" "Д9"
-			(at 132.08 71.12 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 132.08 71.12 90)
 			(hide yes)
 			(show_name no)
@@ -8480,17 +8282,6 @@
 			)
 		)
 		(property "Diy-tubes_link" "https://diy-tubes.ru/index.php?route=product/product&path=25_32&product_id=912"
-			(at 142.24 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 142.24 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9038,17 +8829,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 73.66 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 73.66 57.15 0)
 			(hide yes)
@@ -9273,17 +9053,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 36.83 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 36.83 137.16 0)
 			(hide yes)
@@ -9409,17 +9178,6 @@
 			)
 		)
 		(property "Diy-tubes_link" "https://diy-tubes.ru/index.php?route=product/product&path=25_81&product_id=295"
-			(at 36.83 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 36.83 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -9565,17 +9323,6 @@
 			)
 		)
 		(property "Diy-tubes_link" ""
-			(at 167.64 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 167.64 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -9753,17 +9500,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 105.41 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 105.41 116.84 0)
 			(hide yes)
@@ -9921,17 +9657,6 @@
 			)
 		)
 		(property "Diy-tubes_link" ""
-			(at 46.99 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 46.99 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -10108,17 +9833,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 63.5 139.7 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 63.5 139.7 90)
 			(hide yes)
@@ -10256,17 +9970,6 @@
 			)
 		)
 		(property "Manufacturer" "DC Components"
-			(at 69.85 144.78 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 69.85 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -10424,17 +10127,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 76.2 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 76.2 144.78 0)
 			(hide yes)
@@ -10572,17 +10264,6 @@
 			)
 		)
 		(property "Manufacturer" "JB"
-			(at 110.49 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 110.49 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -10740,17 +10421,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 88.9 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 88.9 144.78 0)
 			(hide yes)
@@ -10898,17 +10568,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 88.9 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 88.9 154.94 0)
 			(hide yes)
@@ -11046,17 +10705,6 @@
 			)
 		)
 		(property "Diy-tubes_link" ""
-			(at 99.06 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 99.06 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -11291,17 +10939,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 110.49 127 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 110.49 127 90)
 			(hide yes)
@@ -11439,17 +11076,6 @@
 			)
 		)
 		(property "Manufacturer" "KLS"
-			(at 110.49 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 110.49 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -12151,17 +11777,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 36.83 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 36.83 154.94 0)
 			(hide yes)
@@ -12300,17 +11915,6 @@
 			)
 		)
 		(property "MPN" "Д9"
-			(at 132.08 82.55 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 132.08 82.55 90)
 			(hide yes)
 			(show_name no)
@@ -12476,17 +12080,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 123.19 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 123.19 82.55 0)
 			(hide yes)
@@ -12610,17 +12203,6 @@
 			)
 		)
 		(property "Diy-tubes_link" ""
-			(at 158.75 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 158.75 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -12775,17 +12357,6 @@
 				)
 			)
 		)
-		(property "Unit" "pcs"
-			(at 118.11 82.55 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Type" "Electronics"
 			(at 118.11 82.55 90)
 			(hide yes)
@@ -12898,17 +12469,6 @@
 				)
 			)
 		)
-		(property "Unit" ""
-			(at 242.57 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "3e5d8580-a5ff-4a51-bc2e-a92ddefe672e")
 		)
@@ -12983,17 +12543,6 @@
 			)
 		)
 		(property "Description" "Штырь на плату PLH-5 (2 и 4 выводы удалить из пластикового корпуса)"
-			(at 245.11 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 245.11 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -13117,17 +12666,6 @@
 				)
 			)
 		)
-		(property "Unit" ""
-			(at 242.57 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "ec333fd3-cb07-4d05-8666-dc2f964c8c39")
 		)
@@ -13236,17 +12774,6 @@
 				)
 			)
 		)
-		(property "Unit" ""
-			(at 261.62 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "a55684de-4fc6-4ecb-b590-3c3749fdb9b5")
 		)
@@ -13327,17 +12854,6 @@
 			)
 		)
 		(property "Type" "Material"
-			(at 242.57 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" ""
 			(at 242.57 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -13452,17 +12968,6 @@
 				)
 			)
 		)
-		(property "Unit" ""
-			(at 267.97 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "30aee414-e853-4c0f-add6-a4f0e94a90e7")
 		)
@@ -13561,17 +13066,6 @@
 				)
 			)
 		)
-		(property "Unit" ""
-			(at 267.97 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "10a66795-d208-4faa-96b1-f596a2bbe4d1")
 		)
@@ -13646,17 +13140,6 @@
 			)
 		)
 		(property "Description" "Штырь на плату PLH-5 (2 и 4 выводы удалить из пластикового корпуса)"
-			(at 236.22 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Unit" "pcs"
 			(at 236.22 78.74 0)
 			(hide yes)
 			(show_name no)
