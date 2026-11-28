@@ -782,7 +782,7 @@
       }
     ],
     "bom_settings": {
-      "exclude_dnp": true,
+      "exclude_dnp": false,
       "fields_ordered": [
         {
           "group_by": false,
@@ -900,8 +900,8 @@
         }
       ],
       "filter_string": "",
-      "group_symbols": true,
-      "include_excluded_from_bom": false,
+      "group_symbols": false,
+      "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
@@ -949,7 +949,7 @@
         "uuid": "9ae8a131-9f13-49bd-8fb7-91ebb13a6119"
       }
     ],
-    "used_designators": "J1,_X2,_WIRE2-4",
+    "used_designators": "_HST2,J1,_X2,_WIRE2-4",
     "variants": [
       {
         "description": "Только симметричное ограничение; гнездо питания на панель (корпус)",

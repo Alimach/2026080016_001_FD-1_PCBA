@@ -3578,9 +3578,9 @@
 		)
 		(uuid "2fd4b4c5-01c2-47df-b019-b028c471f1da")
 	)
-	(text "Без посадочного места: провода и прочие материалы"
+	(text "Материалы и прочие компоненты, \nне устанавливаемые непосредственно на плату"
 		(exclude_from_sim no)
-		(at 257.302 62.23 0)
+		(at 257.302 62.738 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9312,12 +9312,10 @@
 					(variant
 						(name "SIM-PAN")
 						(dnp yes)
-						(in_bom no)
 					)
 					(variant
 						(name "SW-PAN")
 						(dnp yes)
-						(in_bom no)
 					)
 				)
 			)
@@ -9479,7 +9477,7 @@
 				)
 			)
 		)
-		(property "Value" "SF17010F-0302"
+		(property "Value" "SF17020F-0302"
 			(at 169.672 59.436 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9511,7 +9509,7 @@
 				)
 			)
 		)
-		(property "Description" "Переключатель ножной 3PDT, SF17010F-0302, под пайку провода"
+		(property "Description" "Переключатель ножной 3PDT, SF17020F-0302, под пайку провода"
 			(at 167.64 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -9657,7 +9655,7 @@
 				)
 			)
 		)
-		(property "Value" "SF17010F-0302"
+		(property "Value" "SF17020F-0302"
 			(at 105.41 108.3564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9689,7 +9687,7 @@
 				)
 			)
 		)
-		(property "Description" "Переключатель ножной 3PDT, SF17010F-0302, под пайку провода"
+		(property "Description" "Переключатель ножной 3PDT, SF17020F-0302, под пайку провода"
 			(at 105.41 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9835,7 +9833,7 @@
 				)
 			)
 		)
-		(property "Value" "SF17010F-0302"
+		(property "Value" "SF17020F-0302"
 			(at 47.244 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9867,7 +9865,7 @@
 				)
 			)
 		)
-		(property "Description" "Переключатель ножной 3PDT, SF17010F-0302, под пайку провода"
+		(property "Description" "Переключатель ножной 3PDT, SF17020F-0302, под пайку провода"
 			(at 46.99 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12087,7 +12085,7 @@
 				)
 			)
 		)
-		(property "Description" "Гнездо KLS1-DC-022B-2.0, отверстие Ø 5,5 мм, штырь Ø 2 мм, на панель, Ø 11 мм, гайка снизу, под провод"
+		(property "Description" "Гнездо KLS1-DC-022B-2.0, отверстие Ø 5,5 мм, штырь Ø 2 мм, на панель, установочное отверстие Ø 11 мм, гайка снизу, под провод"
 			(at 36.83 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -12192,12 +12190,10 @@
 					(variant
 						(name "SIM-PCB")
 						(dnp yes)
-						(in_bom no)
 					)
 					(variant
 						(name "SW-PCB")
 						(dnp yes)
-						(in_bom no)
 					)
 				)
 			)
@@ -12350,12 +12346,10 @@
 					(variant
 						(name "SIM-PAN")
 						(dnp yes)
-						(in_bom no)
 					)
 					(variant
 						(name "SIM-PCB")
 						(dnp yes)
-						(in_bom no)
 					)
 				)
 			)
@@ -12518,12 +12512,10 @@
 					(variant
 						(name "SW-PAN")
 						(dnp yes)
-						(in_bom no)
 					)
 					(variant
 						(name "SW-PCB")
 						(dnp yes)
-						(in_bom no)
 					)
 				)
 			)
@@ -12717,7 +12709,7 @@
 				)
 			)
 		)
-		(property "Description" "Сверхминиатюрный переключатель SMTS-101, ON-OFF, SPST, установочное отверстие 5 мм, 2 контакта"
+		(property "Description" "Сверхминиатюрный переключатель SMTS-101, ON-OFF, SPST, установочное отверстие Ø 5 мм, 2 контакта"
 			(at 118.11 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -12819,12 +12811,10 @@
 					(variant
 						(name "SIM-PAN")
 						(dnp yes)
-						(in_bom no)
 					)
 					(variant
 						(name "SIM-PCB")
 						(dnp yes)
-						(in_bom no)
 					)
 				)
 			)
@@ -12929,11 +12919,11 @@
 					(unit 1)
 					(variant
 						(name "SIM-PCB")
-						(in_bom no)
+						(dnp yes)
 					)
 					(variant
 						(name "SW-PCB")
-						(in_bom no)
+						(dnp yes)
 					)
 				)
 			)
@@ -13155,7 +13145,7 @@
 					)
 					(variant
 						(name "SIM-PCB")
-						(in_bom no)
+						(dnp yes)
 					)
 					(variant
 						(name "SW-PCB")
@@ -13379,6 +13369,224 @@
 							(name "Description")
 							(value "Провод МГШВ-0,2 кв.мм (AWG24), чёрный, длина 60 мм")
 						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 267.97 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ad069a82-ef97-4d7a-987d-51f1057a51b3")
+		(property "Reference" "_HST2"
+			(at 270.51 96.5199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Ø2/1 mm"
+			(at 270.51 99.0599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 267.97 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 267.97 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Трубка ПВХ термоусаживаемая Ø 2/1 мм, длина 30 мм"
+			(at 267.97 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "Material"
+			(at 267.97 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Unit" ""
+			(at 267.97 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30aee414-e853-4c0f-add6-a4f0e94a90e7")
+		)
+		(instances
+			(project "First_Distortion_FD-1"
+				(path "/9ae8a131-9f13-49bd-8fb7-91ebb13a6119"
+					(reference "_HST2")
+					(unit 1)
+					(variant
+						(name "SIM-PCB")
+						(dnp yes)
+					)
+					(variant
+						(name "SW-PCB")
+						(dnp yes)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 267.97 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ee45297c-b048-456e-b79c-232b951b0aad")
+		(property "Reference" "_HST1"
+			(at 270.51 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Ø1.5/0.85 mm"
+			(at 270.51 92.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 267.97 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 267.97 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Трубка ПВХ термоусаживаемая Ø 1,5/0,85 мм, длина 14 мм"
+			(at 267.97 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "Material"
+			(at 267.97 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Unit" ""
+			(at 267.97 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "10a66795-d208-4faa-96b1-f596a2bbe4d1")
+		)
+		(instances
+			(project "First_Distortion_FD-1"
+				(path "/9ae8a131-9f13-49bd-8fb7-91ebb13a6119"
+					(reference "_HST1")
+					(unit 1)
+					(variant
+						(name "SIM-PAN")
+						(dnp yes)
+					)
+					(variant
+						(name "SIM-PCB")
+						(dnp yes)
 					)
 				)
 			)
